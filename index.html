@@ -140,10 +140,20 @@ footer li{list-style:none;margin:10px 0}footer a:hover{color:#fff}
 .prompt{left:0}.timeline{right:0}.stage{margin-top:30px;padding-bottom:70px}}
 @media(max-width:600px){.nav .btn-green{display:none}.logo{font-size:16px;letter-spacing:.2em}section{padding:70px 0}.grid,.collections{grid-template-columns:1fr}.wrap{padding:0 18px}.hero{padding-top:120px}
 .prompt{width:min(320px,88vw);bottom:74px}.timeline{width:min(330px,90vw)}.dark,.prefooter{margin:0 8px;border-radius:30px}}
+.drop{position:relative}.menu{position:absolute;top:calc(100% + 14px);left:-18px;background:#fff;color:var(--ink);border-radius:20px;padding:14px;min-width:320px;box-shadow:0 30px 70px rgba(0,0,0,.3);opacity:0;visibility:hidden;transform:translateY(8px);transition:.3s}
+.drop:hover .menu,.drop:focus-within .menu{opacity:1;visibility:visible;transform:none}
+.menu a{display:block;padding:11px 14px;border-radius:13px}.menu a:hover{background:var(--ice)}.menu a b{display:block;font-size:16px}.menu a span{color:var(--mut);font-size:14px}
+.rows{display:grid;gap:22px;margin-top:60px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+.row2:nth-child(even) .visual{order:2}.row2 .card{display:flex;flex-direction:column;justify-content:center}
+.price{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.plan{background:#fff;border-radius:var(--r);padding:34px;box-shadow:0 10px 36px rgba(13,46,48,.07)}
+.plan.hot{background:var(--forest);color:#fff;transform:translateY(-10px)}
+.plan b{font-size:44px}.plan ul{list-style:none;margin:20px 0}.plan li{margin:11px 0;color:var(--mut)}.plan.hot li{color:#cfe0de}
+@media(max-width:1000px){.row2,.price{grid-template-columns:1fr}.row2:nth-child(even) .visual{order:0}.menu{display:none}}
 </style></head><body>
 <div id="loader"><div class="mark">REELCRAFT</div></div><canvas id="spark"></canvas>
 <header id="hdr"><div class="wrap nav"><a class="logo" href="#"><i></i>REELCRAFT</a>
-<nav id="menu"><a href="#products">Products</a><a href="#solutions">Solutions</a><a href="#customers">Customers</a><a href="#hub">Resources</a><a href="#cta">Pricing</a></nav>
+<nav id="menu"><span class="drop"><a href="#products">Products ▾</a><span class="menu"><a href="#products"><b>Rio, the AI Editor</b><span>Your AI video editing assistant</span></a><a href="#products"><b>Creation Studio</b><span>Cut, design, caption, export</span></a><a href="#hub"><b>Brand Hub</b><span>Define the brand once</span></a><a href="#products"><b>Captions</b><span>On-brand captions, automatically</span></a></span></span><span class="drop"><a href="#solutions">Solutions ▾</a><span class="menu"><a href="#solutions"><b>Sports</b><span>Game-day speed content</span></a><a href="#solutions"><b>Media &amp; Publishers</b><span>Clips at news pace</span></a><a href="#solutions"><b>Agencies</b><span>Every client brand, locked</span></a></span></span><a href="#customers">Customers</a><a href="#hub">Resources</a><a href="#pricing">Pricing</a></nav>
 <div class="sp"></div><a class="btn btn-ghost" href="#cta">Log in</a><a class="btn btn-green" href="#cta">Request a demo</a><button id="burger" aria-label="Menu">☰</button></div></header>
 
 <div class="hero"><div class="wrap hero-grid"><div>
@@ -185,6 +195,9 @@ footer li{list-style:none;margin:10px 0}footer a:hover{color:#fff}
 <div class="card"><h3>From draft to approved, one place</h3><p>Invite teammates, share external review links, and move every project to publish without five tools that don't talk to each other.</p><div class="layers"><div class="layer" style="background:var(--ice);color:var(--ink)">Draft <span>●</span></div><div class="layer" style="background:var(--ice);color:var(--ink)">In review <span>●</span></div><div class="layer" style="background:var(--ice);color:var(--ink)">Approved <span>✓</span></div></div></div></div>
 </div></section>
 
+<section style="padding-top:10px"><div class="wrap">
+<span class="kick">How it works</span><h2 class="reveal">From raw footage to finished post,<br>without leaving your brand.</h2>
+<div class="rows" id="rows"></div></div></section>
 <section class="dark"><div class="wrap">
 <span class="kick">One home for all things social</span><h2 class="reveal">Stop paying for five tools<br>that don't talk to each other.</h2>
 <p class="lead">Editing, design, review, media and brand live in one place, with an AI editor that already knows your brand.</p>
@@ -211,6 +224,13 @@ footer li{list-style:none;margin:10px 0}footer a:hover{color:#fff}
 <div class="grid" id="pgrid"></div>
 </div></section>
 
+<section id="pricing" style="padding-top:20px"><div class="wrap">
+<span class="kick">Pricing</span><h2 class="reveal">Start free. Scale when the<br>whole team is posting.</h2>
+<div class="price">
+<div class="plan"><h3>Starter</h3><b>$0</b><span> / month</span><ul><li>✓ Rio AI editor, 10 exports</li><li>✓ 1 brand hub</li><li>✓ Auto-captions</li></ul><a class="btn btn-dark" href="#cta">Start for free</a></div>
+<div class="plan hot"><h3>Team</h3><b>$49</b><span> / seat / month</span><ul><li>✓ Unlimited exports + templates</li><li>✓ Collaboration + approvals</li><li>✓ Media Hub + mobile app</li></ul><a class="btn btn-green" href="#cta">Request a demo</a></div>
+<div class="plan"><h3>Enterprise</h3><b>Custom</b><ul><li>✓ Multi-brand hubs + roles</li><li>✓ SSO + dedicated support</li><li>✓ League / network rollout</li></ul><a class="btn btn-dark" href="#cta">Talk to sales</a></div>
+</div></div></section>
 <div class="prefooter" id="cta"><h2>Your next post is just<br>a click away.</h2>
 <p>Try Reelcraft for free and see how quickly your team can go from idea to publish.</p>
 <div class="cta" style="justify-content:center"><a class="btn btn-green" href="#">Start for free →</a><a class="btn btn-light" href="#">Request a demo</a></div></div>
@@ -220,7 +240,7 @@ footer li{list-style:none;margin:10px 0}footer a:hover{color:#fff}
 <div><h4>Products</h4><ul><li><a href="#products">Rio, the AI Editor</a></li><li><a href="#products">Creation Studio</a></li><li><a href="#hub">Brand Hub</a></li><li><a href="#products">Captions</a></li><li><a href="#products">Media Hub</a></li></ul></div>
 <div><h4>Solutions</h4><ul><li><a href="#solutions">Sports</a></li><li><a href="#solutions">Media</a></li><li><a href="#solutions">Agencies</a></li><li><a href="#solutions">Consumer Brands</a></li></ul></div>
 <div><h4>Resources</h4><ul><li><a href="#customers">Customer Stories</a></li><li><a href="#hub">Blog</a></li><li><a href="#hub">What's New</a></li><li><a href="#hub">Help Center</a></li></ul></div>
-<div><h4>Company</h4><ul><li><a href="#cta">Pricing</a></li><li><a href="#cta">Careers</a></li><li><a href="#cta">Events</a></li><li><a href="#cta">Get in touch</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="#pricing">Pricing</a></li><li><a href="#cta">Careers</a></li><li><a href="#cta">Events</a></li><li><a href="#cta">Get in touch</a></li></ul></div>
 </div><div class="fbot"><span>© 2026 Reelcraft — replica concept, own code.</span><span>Privacy · Terms · Instagram · LinkedIn · YouTube</span></div></div></footer>
 
 <script>
@@ -255,6 +275,8 @@ $('#cnext').onclick=()=>car(1);$('#cprev').onclick=()=>car(-1);setInterval(()=>{
 // products
 const prods=[['✦','#fa5d1e','Rio, the AI Editor','Describe the cut and get a first pass on a real timeline, in your brand.'],['⬣','#532876','Brand Hub','Fonts, colors, templates, presets and licensed audio in one place, applied automatically.'],['◎','#2796f1','Collaboration','Shared projects, review links, frame-level comments, statuses and approvals.'],['▦','#0a6630','Media Hub','A shared media library, connected to your sources, one click from every project.'],['▶','#6a2511','Creation Studio','Video and graphics in one on-brand editor with AI built in, desktop and mobile.'],['Aa','#0c324f','Captions & Templates','Auto-captions in your presets, translated everywhere; designer templates your team fills.']];
 $('#pgrid').innerHTML=prods.map(p=>`<div class="prod reveal"><div class="ic" style="background:${p[1]}">${p[0]}</div><h3>${p[2]}</h3><p>${p[3]}</p><a href="#cta">Learn more →</a></div>`).join('');
+const rows=[['Build design-forward templates','Editable zones for the team, locked elements for the brand — freedom to move faster, safely.','linear-gradient(150deg,#532876,#c88afa)','Templates'],['Create with simple prompts','Let AI handle the heavy lifting so you focus on the finishing touches.','linear-gradient(150deg,#fa5d1e,#f5d451)','Prompt → cut'],['Edit on a real timeline','Precise control over every layer, animation and custom easing.','linear-gradient(150deg,#0c324f,#2796f1)','Timeline'],['Design + cut in one editor','Graphics and video together, colours, type and layouts already in place.','linear-gradient(150deg,#0a6630,#00b72b)','One editor'],['Shoot it. Finish it. Post it.','The full brand hub in your pocket, built for the pace of social.','linear-gradient(150deg,#6a2511,#fa5d1e)','Mobile app'],['Invite, review, approve','Feedback in context, draft to approved in one place.','linear-gradient(150deg,#0d2e30,#17555a)','Collaboration']];
+$('#rows').innerHTML=rows.map(r=>`<div class="row2 reveal"><div class="visual" style="background:${r[2]};min-height:280px"><h3>${r[3]}</h3><p>Reelcraft studio</p></div><div class="card"><h3>${r[0]}</h3><p>${r[1]}</p></div></div>`).join('');
 // reveal + counters
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
  e.target.querySelectorAll?.('[data-n]').forEach(el=>{const n=+el.dataset.n;let v=0;const iv=setInterval(()=>{v+=Math.ceil(n/40);if(v>=n){v=n;clearInterval(iv)}el.textContent=v+(n===400?'+':'')},30)});io.unobserve(e.target)}}),{threshold:.18});
